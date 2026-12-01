@@ -29,6 +29,7 @@ Verified by reading the repo (`main` @ `ae3a51f`) and the live site.
 
 1. **Repo visibility** decision (public vs private). GitHub settings, Tugan's call.
 2. Optional: `/update-shows` custom command in `.claude/commands/`.
+3. Add the link to the So What's Next Club Sessions show (30 Jan 2027) once Tugan has it.
 
 ## Parked / later
 - No-code CMS (Sveltia vs Decap). Sveltia 1.0 slipped to late 2026. Content is baked
