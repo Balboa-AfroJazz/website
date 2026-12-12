@@ -48,7 +48,8 @@ Verified by reading the repo (`main` @ `ae3a51f`) and the live site.
   Bandcamp album id `3631149298`.
 - EP cover and mobile-menu artwork (`balboa-dropdown.jpg`): painting by Joshua van Iersel
   (2022). Credited under the EP blurb on the Media page.
-- About photo: live shot by Eric Schoemans (Jul 2026, watermarked). The page shows
+- About photo: live shot by Eric Schoemans (Jul 2026, watermarked), credited under the
+  photo. Eric is OK with the public hi-res download. The page shows
   `balboa-press-photo-lowres.jpg`; the link under it downloads `balboa-press-photo.jpg`
   (3752x2501, 5 MB).
 - Lineup: Marco Krijger (Hammond), Kenneth a Joe Liauw (Drums),
