@@ -40,13 +40,17 @@ Verified by reading the repo (`main` @ `ae3a51f`) and the live site.
 - Transparent logo asset (`balboa.jpg` has a baked background); nav logo crop.
 - Proper favicon (currently inline-SVG orange "B").
 - Unused `--plinth` CSS variable (harmless).
-- About photo shows fewer people than the roster; trumpet seat still open.
+- Trumpet seat still open (the About photo shows the other six).
+- `balboa-band.jpg` (old About photo) is no longer used on the site. Keep or delete.
 
 ## Facts
 - EP "In the Ghetto", released 1 May 2024, 6 tracks, Daltoon Studio, Eindhoven.
   Bandcamp album id `3631149298`.
 - EP cover and mobile-menu artwork (`balboa-dropdown.jpg`): painting by Joshua van Iersel
   (2022). Credited under the EP blurb on the Media page.
+- About photo: live shot by Eric Schoemans (Jul 2026, watermarked). The page shows
+  `balboa-press-photo-lowres.jpg`; the link under it downloads `balboa-press-photo.jpg`
+  (3752x2501, 5 MB).
 - Lineup: Marco Krijger (Hammond), Kenneth a Joe Liauw (Drums),
   Joost van Loon (Guitar), Tugan Turgut (Bass), Onno Buijs (Sax), Christophe Millet
   (Percussion), Trumpet seat open.
